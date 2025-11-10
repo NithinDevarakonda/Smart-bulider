@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Resume — Smart Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div id="snow"></div>
+  <div class="resume-wrapper">
+    <div class="controls">
+      <button id="downloadPdf"><span>Download PDF</span></button>
+      <button id="editBtn">Edit</button>
+    </div>
+
+    <div id="resumePreview" class="resume modern">
+      <!-- generated resume will inject here -->
+    </div>
+  </div>
+
+  <script src="resume.js"></script>
+</body>
+</html>

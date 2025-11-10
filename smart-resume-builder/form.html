@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Form — Smart Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="snow"></div>
+  <div class="form-container">
+    <h1>Smart Resume Builder</h1>
+    <p style="text-align:center;">Selected Template: <strong id="sel">none</strong></p>
+
+    <form id="resumeForm">
+      <label>Upload Photo (optional):</label>
+      <input id="photo" type="file" accept="image/*">
+
+      <label>Full Name:</label>
+      <input id="name" type="text" placeholder="Enter your full name" required>
+
+      <label>Email:</label>
+      <input id="email" type="email" placeholder="Enter your email" required>
+
+      <label>Phone:</label>
+      <input id="phone" type="text" placeholder="Enter your phone number">
+
+      <label>Location:</label>
+      <input id="location" type="text" placeholder="Enter your location" required>
+
+      <label>Course:</label>
+      <select id="course">
+        <option value="">-- Select course --</option>
+        <option value="bca">BCA</option>
+        <option value="bba">BBA</option>
+        <option value="btech">B.Tech</option>
+        <option value="mtech">M.Tech</option>
+        <option value="mba">MBA</option>
+        <option value="other">Other</option>
+      </select>
+
+      <div class="row-inline">
+        <button id="suggestBtn" type="button">Suggest Summary & Skills</button>
+        <button id="generateBtn" type="button">Save & Preview</button>
+      </div>
+
+      <label>Summary:</label>
+      <textarea id="summary" placeholder="Write a short professional summary..."></textarea>
+
+      <label>Skills (comma separated):</label>
+      <input id="skills" type="text" placeholder="e.g. HTML, CSS, JavaScript">
+
+      <label>Experience (optional):</label>
+      <textarea id="experience" placeholder="Describe your previous work experience..."></textarea>
+
+      <label>Languages Known (comma):</label>
+      <input id="languages" type="text" placeholder="e.g. English, Telugu, Hindi">
+
+      <label>Projects (BCA/BBA optional):</label>
+      <textarea id="projects" placeholder="Mention your academic or personal projects..."></textarea>
+
+      <button id="submitBtn" type="button">Generate Resume</button>
+    </form>
+
+    <a href="index.html" id="backLink">← Back to templates</a>
+  </div>
+
+  <script src="form.js"></script>
+</body>
+</html>
